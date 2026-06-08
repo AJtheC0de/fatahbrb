@@ -73,10 +73,25 @@ menuButton?.addEventListener("click", () => {
   navigation.classList.toggle("open", !open);
 });
 
+const closeNavigation = () => {
+  navigation?.classList.remove("open");
+  menuButton?.setAttribute("aria-expanded", "false");
+  menuButton?.setAttribute("aria-label", "Menü öffnen");
+};
+
 navigation?.addEventListener("click", (event) => {
   if (!event.target.matches("a")) return;
-  navigation.classList.remove("open");
-  menuButton?.setAttribute("aria-expanded", "false");
+  closeNavigation();
+});
+
+document.addEventListener("click", (event) => {
+  if (!navigation?.classList.contains("open")) return;
+  if (navigation.contains(event.target) || menuButton?.contains(event.target)) return;
+  closeNavigation();
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") closeNavigation();
 });
 
 const observer = new IntersectionObserver((entries) => {

@@ -46,9 +46,16 @@ h1 em, h2 em { color: var(--gold-bright); font-style: normal; font-weight: 600; 
 .nav-links a { color: #c9c5bd; font-size: 12px; font-weight: 600; transition: color .25s; }
 .nav-links a:hover { color: var(--cream); }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 16px; border: 0; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .04em; cursor: pointer; transition: transform .3s var(--ease), background .3s, box-shadow .3s; }
-.button i { font-size: 16px; font-style: normal; transition: transform .3s var(--ease); }
+.button i { font-style: normal; transition: transform .3s var(--ease); }
 .button:hover { transform: translateY(-3px); }
 .button:hover i { transform: translate(2px, -2px); }
+.arrow-up, .arrow-down { width: 13px; height: 13px; position: relative; display: inline-block; flex: 0 0 auto; font-size: 0 !important; }
+.arrow-up::before, .arrow-down::before { content: ""; position: absolute; background: currentColor; }
+.arrow-up::after, .arrow-down::after { content: ""; position: absolute; border-color: currentColor; border-style: solid; }
+.arrow-up::before { width: 12px; height: 1.5px; left: 0; top: 6px; transform: rotate(-45deg); transform-origin: center; }
+.arrow-up::after { width: 6px; height: 6px; right: 0; top: 0; border-width: 1.5px 1.5px 0 0; }
+.arrow-down::before { width: 1.5px; height: 11px; left: 5.75px; top: 0; }
+.arrow-down::after { width: 6px; height: 6px; left: 2.75px; bottom: 0; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
 .button-small { padding: 13px 17px 13px 20px; background: var(--cream); color: var(--ink); }
 .button-primary { padding: 17px 22px 17px 26px; background: var(--gold-bright); color: var(--ink); box-shadow: 0 14px 40px rgba(200,166,106,.18); }
 .button-primary:hover { background: #f1d39a; box-shadow: 0 18px 50px rgba(200,166,106,.3); }
@@ -116,7 +123,7 @@ h1 { max-width: 760px; font-size: clamp(58px, 8.3vw, 116px); line-height: .87; l
 .service-card.featured { border-color: rgba(228,197,141,.38); background: linear-gradient(145deg, rgba(200,166,106,.13), rgba(255,255,255,.025)); }
 .popular { position: absolute; top: 0; right: 24px; padding: 7px 9px; border-radius: 0 0 8px 8px; background: var(--gold-bright); color: var(--ink); font-size: 7px; font-weight: 800; letter-spacing: .14em; }
 .card-top { display: flex; justify-content: space-between; color: #77736c; font-size: 10px; }
-.card-top i { color: var(--gold); font-style: normal; font-size: 16px; }
+.card-top i { color: var(--gold); font-style: normal; }
 .service-icon { width: 48px; height: 48px; margin: 46px 0 26px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 15px; background: rgba(255,255,255,.04); color: var(--gold-bright); font-size: 18px; box-shadow: inset 0 1px rgba(255,255,255,.1); }
 .service-card h3 { font-size: 21px; letter-spacing: -.04em; }
 .service-card p { margin-top: 11px; color: var(--muted); font-size: 12px; line-height: 1.65; }
@@ -306,6 +313,7 @@ footer { padding: 32px 0; border-top: 1px solid var(--line); background: var(--s
   .review-card { min-height: 225px; padding: 24px; }
   .review-card p { font-size: 17px; }
   .form-row { grid-template-columns: 1fr; }
+  .booking-form input, .booking-form textarea { font-size: 16px; }
   .footer-grid { grid-template-columns: 1fr; gap: 22px; }
   .footer-company { grid-column: auto; text-align: left; }
   .legal-page { padding-top: 110px; }
