@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Fatah Barber Shop in Emmenbrücke. Moderne Herren- und Kinderhaarschnitte, Fades, Bartpflege und Styling.">
+  <title>Fatah Barber Shop | Emmenbrücke</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <script>
+    document.documentElement.dataset.theme = localStorage.getItem("atelier-theme") || "dark";
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="logo" href="#home" aria-label="Fatah Barber Shop Startseite">
+        <img class="brand-logo" src="assets/fatahlogo-web.png" alt="Fatah Barber Shop" width="420" height="213">
+      </a>
+
+      <nav class="nav-links" id="site-nav" aria-label="Hauptnavigation">
+        <a href="#services">Services</a>
+        <a href="#studio">Studio</a>
+        <a href="#gallery">Galerie</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-label="Lightmode aktivieren" aria-pressed="false">
+        <span class="theme-icon theme-sun" aria-hidden="true">☼</span>
+        <span class="theme-icon theme-moon" aria-hidden="true">☾</span>
+      </button>
+      <a class="button button-small nav-book" href="#kontakt"><span>Kontakt</span><i>↗</i></a>
+      <button class="menu-toggle" type="button" aria-label="Menü öffnen" aria-controls="site-nav" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="orb orb-one" aria-hidden="true"></div>
+      <div class="orb orb-two" aria-hidden="true"></div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="availability glass reveal" id="opening-status" role="status" aria-live="polite">
+            <span class="status-dot"></span>
+            <span class="status-text">Öffnungszeiten werden geprüft …</span>
+          </div>
+          <p class="kicker reveal">FATAH BARBER SHOP · EMMEN</p>
+          <h1 class="reveal">Dein Style.<br><em>Unser Handwerk.</em></h1>
+          <p class="hero-lead reveal">Moderne Herren- und Kinderhaarschnitte, präzise Fades und gepflegte Bärte – persönlich umgesetzt in Emmenbrücke.</p>
+          <div class="hero-actions reveal">
+            <a class="button button-primary" href="#kontakt"><span>Kontakt aufnehmen</span><i>↗</i></a>
+            <a class="text-link" href="#services">Services entdecken <i>↓</i></a>
+          </div>
+        </div>
+
+        <aside class="hero-card glass reveal">
+          <div class="rating-row">
+            <span class="stars">★★★★★</span>
+            <strong>9.6/10</strong>
+          </div>
+          <p>Persönlicher Service, trendige Styles und ein Ergebnis, das zu dir passt.</p>
+          <div class="customer-row">
+            <div class="avatars" aria-hidden="true"><span>F</span><span>★</span><span>40+</span></div>
+            <small>Basierend auf 40 öffentlichen Bewertungen</small>
+          </div>
+        </aside>
+
+        <div class="scroll-hint" aria-hidden="true"><span></span>SCROLL TO EXPLORE</div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="Unsere Schwerpunkte">
+      <div class="marquee-track">
+        <span>HERRENSCHNITTE</span><i>✦</i><span>SKIN FADES</span><i>✦</i><span>BARTPFLEGE</span><i>✦</i><span>KIDS CUTS</span><i>✦</i>
+        <span>HERRENSCHNITTE</span><i>✦</i><span>SKIN FADES</span><i>✦</i><span>BARTPFLEGE</span><i>✦</i><span>KIDS CUTS</span><i>✦</i>
+      </div>
+    </div>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">01 / SERVICES</p><h2>Alles für deinen<br><em>besten Look.</em></h2></div>
+          <p>Von zeitlosen Klassikern bis zu modernen Styles. Jeder Service beginnt mit einer ehrlichen Beratung.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <div class="card-top"><span>01</span><i>↗</i></div>
+            <div class="service-icon">✂</div>
+            <h3>Herrenhaarschnitt</h3>
+            <p>Beratung, präziser Schnitt, Styling und Tipps für zuhause.</p>
+            <div class="service-meta"><strong>Herren</strong><span>HAARSCHNITT</span></div>
+          </article>
+          <article class="service-card featured reveal">
+            <div class="popular">MOST WANTED</div>
+            <div class="card-top"><span>02</span><i>↗</i></div>
+            <div class="service-icon">⌁</div>
+            <h3>Skin Fade</h3>
+            <p>Nahtloser Übergang, messerscharfe Konturen und perfektes Finish.</p>
+            <div class="service-meta"><strong>Modern</strong><span>FADE CUT</span></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="card-top"><span>03</span><i>↗</i></div>
+            <div class="service-icon">⌇</div>
+            <h3>Beard Ritual</h3>
+            <p>Bartpflege, klare Konturen und ein sauber abgestimmtes Styling.</p>
+            <div class="service-meta"><strong>Gepflegt</strong><span>BART &amp; KONTUR</span></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="card-top"><span>04</span><i>↗</i></div>
+            <div class="service-icon">✦</div>
+            <h3>Kids Cut</h3>
+            <p>Geduldiger, moderner Haarschnitt für die jüngsten Kunden.</p>
+            <div class="service-meta"><strong>Kinder</strong><span>HAARSCHNITT</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section studio" id="studio">
+      <div class="container studio-grid">
+        <div class="studio-visual reveal">
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1200&q=80" alt="Moderner Barbershop-Innenraum" loading="lazy" width="1200" height="1500">
+          <a class="location-card glass" href="https://www.google.com/maps/place/Fatah+Barber+Shop+-+Emmen/@47.0815892,8.2696772,17z" target="_blank" rel="noopener">
+            <span>STANDORT</span>
+            <strong>Emmenbrücke</strong>
+            <small>Neuenkirchstrasse 14 <i>↗</i></small>
+          </a>
+        </div>
+        <div class="studio-copy">
+          <p class="eyebrow reveal">02 / FATAH BARBER SHOP</p>
+          <h2 class="reveal">Persönlich.<br>Präzise. Modern.</h2>
+          <p class="large-copy reveal">In Emmenbrücke verbinden wir klassische Barber-Technik mit aktuellen Styles – für Erwachsene und Kinder.</p>
+          <div class="principles">
+            <div class="principle reveal"><span>01</span><div><h3>Dein Wunsch zählt</h3><p>Wir hören zu und setzen den Style passend zu dir um.</p></div></div>
+            <div class="principle reveal"><span>02</span><div><h3>Saubere Details</h3><p>Präzise Übergänge, klare Konturen und ein gepflegtes Finish.</p></div></div>
+            <div class="principle reveal"><span>03</span><div><h3>Für Gross und Klein</h3><p>Persönlicher Service für Herren, Jugendliche und Kinder.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-heading compact reveal">
+          <div><p class="eyebrow">03 / SELECTED WORK</p><h2>Fresh from<br><em>the chair.</em></h2></div>
+          <a class="text-link" href="#kontakt">Dein Style als nächstes <i>↗</i></a>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-tall reveal"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1000&q=80" alt="Präziser Haarschnitt im Studio" loading="lazy" width="1000" height="1300"><figcaption><span>Skin Fade</span><i>01</i></figcaption></figure>
+          <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1000&q=80" alt="Bartpflege mit Rasiermesser" loading="lazy" width="1000" height="800"><figcaption><span>Beard Ritual</span><i>02</i></figcaption></figure>
+          <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=80" alt="Barber bei der Arbeit" loading="lazy" width="1000" height="800"><figcaption><span>Classic Cut</span><i>03</i></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews">
+      <div class="container reviews-heading reveal">
+        <p class="eyebrow">04 / KUNDENSTIMMEN</p>
+        <h2>Das sagen<br><em>unsere Kunden.</em></h2>
+        <div class="reviews-score"><strong>9.6/10</strong><span class="stars">★★★★★</span><small>40 öffentliche Bewertungen</small></div>
+      </div>
+      <div class="reviews-carousel reveal" aria-label="Kundenbewertungen">
+        <div class="reviews-track">
+          <article class="review-card glass"><div class="stars">★★★★★</div><p>Freundlicher Service und saubere, präzise Haarschnitte.</p><footer><strong>Stammkunden</strong><span>Feedback zusammengefasst</span></footer></article>
+          <article class="review-card glass"><div class="stars">★★★★★</div><p>Wünsche werden genau verstanden und passend umgesetzt.</p><footer><strong>Kundenfeedback</strong><span>Feedback zusammengefasst</span></footer></article>
+          <article class="review-card glass"><div class="stars">★★★★★</div><p>Geduldiger, freundlicher Umgang mit den jüngsten Kunden.</p><footer><strong>Familienkunden</strong><span>Feedback zusammengefasst</span></footer></article>
+          <article class="review-card glass"><div class="stars">★★★★★</div><p>Moderne Styles, saubere Konturen und angenehme Atmosphäre.</p><footer><strong>Kundenfeedback</strong><span>Feedback zusammengefasst</span></footer></article>
+          <article class="review-card glass" aria-hidden="true"><div class="stars">★★★★★</div><p>Freundlicher Service und saubere, präzise Haarschnitte.</p><footer><strong>Stammkunden</strong><span>Feedback zusammengefasst</span></footer></article>
+          <article class="review-card glass" aria-hidden="true"><div class="stars">★★★★★</div><p>Wünsche werden genau verstanden und passend umgesetzt.</p><footer><strong>Kundenfeedback</strong><span>Feedback zusammengefasst</span></footer></article>
+          <article class="review-card glass" aria-hidden="true"><div class="stars">★★★★★</div><p>Geduldiger, freundlicher Umgang mit den jüngsten Kunden.</p><footer><strong>Familienkunden</strong><span>Feedback zusammengefasst</span></footer></article>
+          <article class="review-card glass" aria-hidden="true"><div class="stars">★★★★★</div><p>Moderne Styles, saubere Konturen und angenehme Atmosphäre.</p><footer><strong>Kundenfeedback</strong><span>Feedback zusammengefasst</span></footer></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking" id="kontakt">
+      <div class="orb orb-three" aria-hidden="true"></div>
+      <div class="container booking-shell">
+        <div class="booking-copy reveal">
+          <p class="eyebrow">05 / KONTAKT</p>
+          <h2>Besuche uns<br><em>in Emmen.</em></h2>
+          <p>Du findest den Fatah Barber Shop an der Neuenkirchstrasse 14 in Emmenbrücke.</p>
+          <div class="contact-lines">
+            <a class="contact-address" href="https://www.google.com/maps/place/Fatah+Barber+Shop+-+Emmen/@47.0815892,8.2696772,17z" target="_blank" rel="noopener"><span>ADRESSE</span><strong>Neuenkirchstrasse 14<br>6020 Emmenbrücke</strong><i>↗</i></a>
+            <div class="hours-card glass">
+              <div class="hours-title"><span>ÖFFNUNGSZEITEN</span><small>Europe/Zurich</small></div>
+              <div class="hours-row"><strong>MO</strong><span>09:00–18:30</span></div>
+              <div class="hours-row"><strong>DI–DO</strong><span>09:00–19:00</span></div>
+              <div class="hours-row"><strong>FR</strong><span>09:00–21:00</span></div>
+              <div class="hours-row"><strong>SA</strong><span>08:30–17:00</span></div>
+              <div class="hours-row closed"><strong>SO</strong><span>Geschlossen</span></div>
+            </div>
+          </div>
+        </div>
+        <form class="booking-form glass reveal">
+          <div class="form-row">
+            <label>DEIN NAME<input type="text" name="name" autocomplete="name" placeholder="Vor- und Nachname" required></label>
+            <label>TELEFON<input type="tel" name="phone" autocomplete="tel" placeholder="+41 ..." required></label>
+          </div>
+          <label>DEINE NACHRICHT<textarea name="message" placeholder="Wie können wir dir helfen?" required></textarea></label>
+          <button class="button button-primary form-submit" type="submit"><span>Nachricht senden</span><i>↗</i></button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <a class="logo" href="#home" aria-label="Fatah Barber Shop Startseite"><img class="brand-logo footer-brand-logo" src="assets/fatahlogo-web.png" alt="Fatah Barber Shop" width="420" height="213"></a>
+      <div><span>ÖFFNUNGSZEITEN</span><p>MO 09–18:30 · DI–DO 09–19 · FR 09–21 · SA 08:30–17 · SO geschlossen</p></div>
+      <div><span>ADRESSE</span><p><a href="https://www.google.com/maps/place/Fatah+Barber+Shop+-+Emmen/@47.0815892,8.2696772,17z" target="_blank" rel="noopener">Neuenkirchstrasse 14, Emmenbrücke</a></p></div>
+      <div class="footer-legal"><span>RECHTLICHES</span><p><a href="impressum.html">Impressum</a> · <a href="agb.html">AGB</a></p></div>
+      <p class="footer-company">Coiffeur Fatah, Inhaber Saberi · CHE-482.645.369</p>
+    </div>
+  </footer>
+</body>
+</html>
